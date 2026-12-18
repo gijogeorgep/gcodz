@@ -249,6 +249,27 @@ body.is-dragging-card .card{pointer-events:none;user-select:none}
 .rv-card-role{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem;font:500 .76rem 'JetBrains Mono',monospace;color:var(--mut);margin:0;line-height:1.4}
 .rv-meta-sep{color:var(--line)}
 .rv-company{color:var(--b)}
+/* services */
+.services{overflow:hidden;position:relative}
+.sv-head{max-width:1180px;margin:0 auto 3.2rem;display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap}
+.sv-sub{max-width:44ch;color:var(--mut);font-size:.98rem;line-height:1.6}
+.sv-grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
+.sv-card{position:relative;display:flex;flex-direction:column;gap:.95rem;padding:clamp(1.6rem,2.8vw,2.2rem);border-radius:24px;background:linear-gradient(155deg,rgba(255,255,255,.045),rgba(255,255,255,.015));border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);overflow:hidden;transition:border-color .4s ease,box-shadow .4s ease}
+.sv-card:hover{border-color:rgba(0,229,255,.38);box-shadow:0 26px 65px rgba(0,0,0,.45),0 0 34px rgba(124,92,255,.14)}
+.sv-card-glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(320px circle at var(--gx,50%) var(--gy,50%),rgba(0,229,255,.11),rgba(124,92,255,.05) 45%,transparent 70%);opacity:0;transition:opacity .4s ease}
+.sv-card:hover .sv-card-glow{opacity:1}
+.sv-card-top{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:1}
+.sv-num{font:600 .82rem 'JetBrains Mono',monospace;color:var(--b);letter-spacing:.1em}
+.sv-dot{width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,var(--a),var(--b));box-shadow:0 0 12px var(--b)}
+.sv-title{position:relative;z-index:1;font-size:clamp(1.25rem,2vw,1.5rem);font-weight:700;letter-spacing:-.02em;color:#fff;margin:0}
+.sv-desc{position:relative;z-index:1;color:#cfd4e6;font-size:.96rem;line-height:1.62;margin:0;flex:1}
+.sv-tags{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.4rem}
+.sv-tags span{padding:.32rem .75rem;border-radius:99px;font:500 .74rem 'JetBrains Mono',monospace;color:var(--mut);background:rgba(255,255,255,.035);border:1px solid var(--line)}
+.sv-cta-bar{max-width:1180px;margin:2rem auto 0;padding:1.6rem 2rem;border-radius:22px;background:linear-gradient(135deg,rgba(124,92,255,.12),rgba(0,229,255,.07));border:1px solid rgba(0,229,255,.25);display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}
+.sv-cta-copy{display:flex;flex-direction:column;gap:.25rem}
+.sv-cta-copy strong{font-size:1.12rem;color:#fff;letter-spacing:-.01em}
+.sv-cta-copy span{font-size:.9rem;color:var(--mut)}
+.sv-cta-actions{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap}
 /* contact */
 .contact{min-height:100svh;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
 .cglow{position:absolute;left:50%;top:50%;width:70vw;height:70vw;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,rgba(124,92,255,.35),rgba(0,229,255,.1) 45%,transparent 70%);filter:blur(30px);animation:pl 8s ease-in-out infinite;pointer-events:none}
@@ -281,5 +302,5 @@ body.is-dragging-card .card{pointer-events:none;user-select:none}
 .hero-profile-wrap{inset:0;width:100%;left:0;-webkit-mask-image:radial-gradient(ellipse 80% 80% at 50% 40%,#000 30%,transparent 100%);mask-image:radial-gradient(ellipse 80% 80% at 50% 40%,#000 30%,transparent 100%)}.hero-profile-img{object-position:center 15%;opacity:.35}
 .about,.crow{grid-template-columns:1fr}.stick{position:relative;top:0;margin:0 auto 3rem;max-width:260px}.stats{grid-template-columns:repeat(2,1fr);gap:1.5rem}
 .track-container{overflow:visible}.track-wrap{width:100%;transform:none!important}.track{flex-direction:column;width:auto;gap:4rem;transform:none!important;padding:0 6vw 8vh;cursor:default}.track-arrow,.track-nav,.track-hint-bar{display:none!important}.card{width:100%}.pbar{display:none}.bar-r{grid-template-columns:90px 1fr 40px}
-.rv-bento{grid-template-columns:1fr}.rv-card-qmark{font-size:4.6rem}}
+.rv-bento,.sv-grid{grid-template-columns:1fr}.rv-card-qmark{font-size:4.6rem}.sv-cta-bar{padding:1.4rem}}
 @media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition-duration:.01ms!important}}

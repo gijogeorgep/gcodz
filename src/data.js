@@ -51,6 +51,34 @@ export const BR = [
   ['UI/UX & Tailwind CSS', 92]
 ];
 
+// Freelance & Development Services
+export const SERVICES = [
+  {
+    num: '01',
+    title: 'Business, Portfolio & Custom Websites',
+    desc: 'Any website built around your exact needs — business & company sites, personal portfolios, landing pages, coaching centres, and NGO platforms, fast and SEO-ready.',
+    tags: ['Business Sites', 'Portfolios', 'Landing Pages', 'SEO Ready']
+  },
+  {
+    num: '02',
+    title: 'Custom Web Apps & SaaS / LMS',
+    desc: 'End-to-end MERN & Next.js web applications with role-based dashboards, secure authentication, admin panels, and scalable RESTful APIs.',
+    tags: ['MERN Stack', 'Next.js', 'Admin Panels', 'JWT Auth']
+  },
+  {
+    num: '03',
+    title: 'E-Commerce & Booking Systems',
+    desc: 'Online stores, rental platforms, and course portals integrated with Razorpay, Cashfree, Cloudinary media, and automated email alerts.',
+    tags: ['E-Commerce', 'Razorpay', 'Cashfree', 'Cloudinary']
+  },
+  {
+    num: '04',
+    title: 'UI/UX Design & Website Revamps',
+    desc: 'Modern interactive interfaces crafted in Figma and built with Tailwind CSS, Framer Motion, and GSAP to upgrade slow or outdated websites.',
+    tags: ['Figma', 'Tailwind CSS', 'Framer Motion', 'Redesign']
+  }
+];
+
 // Projects data:
 // [title, subtitle, description, tags, hue1, hue2, features, liveStatus, images, liveUrl]
 export const PR = [

@@ -17,7 +17,7 @@ const EO='expo.out',EI='expo.inOut',P3='power3.out';
 function chars(el){const t=el.textContent;el.setAttribute('aria-label',t);el.innerHTML=[...t].map((c,i)=>c===' '?' ':`<span class="cw" aria-hidden="true"><span class="ch" style="--i:${i}">${c}</span></span>`).join('');return $$('.ch',el)}
 function words(el){const t=el.textContent.trim();el.setAttribute('aria-label',t);el.innerHTML=t.split(' ').map(w=>`<span class="w" aria-hidden="true">${w}</span>`).join('');return $$('.w',el)}
 const h1c=chars($('#h1'));h1c.forEach(c=>c.classList.add('grad'));
-const sk=chars($('#sk-h')),wk=chars($('#wk-h')),jn=chars($('#jn-h')),rv=chars($('#rv-h'));
+const sk=chars($('#sk-h')),wk=chars($('#wk-h')),jn=chars($('#jn-h')),rv=chars($('#rv-h')),sv=chars($('#sv-h'));
 const lw=words($('#lead'));
 const ctEl=$('#ct-h .grad-wrap');const ctc=chars(ctEl);ctc.forEach(c=>c.classList.add('grad'));
 const subw=words($('#sub'));
@@ -26,7 +26,7 @@ const subw=words($('#sub'));
 let lenis=null;
 if(!RM){lenis=new Lenis({lerp:.085,smoothWheel:true});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);lenis.stop()}
 
-const SECTION_IDS=['about','skills','work','journey','reviews','contact','top'];
+const SECTION_IDS=['about','skills','work','journey','reviews','services','contact','top'];
 
 const goToSection=(secId,push=true)=>{
   const targetId=secId==='top'?'#top':'#'+secId;
@@ -351,6 +351,9 @@ gsap.from('.cred-card',{y:40,opacity:0,stagger:.12,duration:1,ease:EO,scrollTrig
 /* testimonials */
 gsap.from(rv,{yPercent:110,stagger:.04,duration:1.1,ease:EO,scrollTrigger:{trigger:'#rv-h',start:'top 85%'}});
 gsap.from('.rv-summary',{y:24,opacity:0,duration:.9,ease:EO,scrollTrigger:{trigger:'.rv-head',start:'top 85%'}});
+/* services */
+gsap.from(sv,{yPercent:110,stagger:.04,duration:1.1,ease:EO,scrollTrigger:{trigger:'#sv-h',start:'top 85%'}});
+gsap.from('.sv-sub',{y:20,opacity:0,duration:.9,ease:EO,scrollTrigger:{trigger:'.sv-head',start:'top 85%'}});
 /* contact */
 gsap.from(ctc,{yPercent:120,rotationX:-80,transformOrigin:'50% 100%',stagger:.025,duration:1.3,ease:EO,scrollTrigger:{trigger:'#ct-h',start:'top 80%'}});
 gsap.from('.fld,#send',{y:40,opacity:0,stagger:.1,duration:1,ease:EO,scrollTrigger:{trigger:'.crow',start:'top 85%'}});

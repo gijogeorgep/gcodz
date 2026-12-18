@@ -2,6 +2,7 @@ import { memo } from 'react';
 import { SK_GROUPS, BR, PR, TL, SO, CERTS, ACHIEVEMENTS, PROFILE } from './data.js';
 import ContactForm from './ContactForm.jsx';
 import Testimonials from './Testimonials.jsx';
+import Services from './Services.jsx';
 import SkillIcon from './SkillIcon.jsx';
 
 const pad = i => String(i + 1).padStart(2, '0');
@@ -71,6 +72,7 @@ function Page({ onOpen }) {
     <a href="/work" data-section="work" data-cur="">Work</a>
     <a href="/journey" data-section="journey" data-cur="">Journey</a>
     <a href="/reviews" data-section="reviews" data-cur="">Reviews</a>
+    <a href="/services" data-section="services" data-cur="">Services</a>
     <a href="/contact" data-section="contact" data-cur="">Contact</a>
   </nav>
   <div className="nav-actions">
@@ -88,6 +90,7 @@ function Page({ onOpen }) {
   <a href="/work" data-section="work"><span>Work</span></a>
   <a href="/journey" data-section="journey"><span>Journey</span></a>
   <a href="/reviews" data-section="reviews"><span>Reviews</span></a>
+  <a href="/services" data-section="services"><span>Services</span></a>
   <a href="/contact" data-section="contact"><span>Contact</span></a>
   <a href="/Gijo_George_CV.pdf" download="Gijo_George_CV.pdf" target="_blank" rel="noopener noreferrer" className="menu-cv-link">
     <span>Download CV (PDF) 📄</span>
@@ -319,9 +322,11 @@ function Page({ onOpen }) {
 
 <Testimonials />
 
+<Services />
+
 <section id="contact" className="contact" data-bg="#0a0510" data-nav="contact">
   <div className="cglow"></div>
-  <span className="eyebrow" style={{ position: 'relative' }}>06 — Contact</span>
+  <span className="eyebrow" style={{ position: 'relative' }}>07 — Contact</span>
   <h2 id="ct-h"><span className="grad-wrap">Let’s build something unreal.</span></h2>
   <div className="crow">
     <ContactForm />

@@ -103,9 +103,16 @@ body.hc .cur-dot,body.hc .cur-ring{display:block}
 .stats b{display:block;font-size:clamp(2.4rem,5vw,4rem);font-weight:700}.stats span{color:var(--mut);font-size:.9rem}
 /* skills */
 .skills{overflow:hidden}
-.badges{display:flex;flex-wrap:wrap;gap:1rem;margin:3rem 0 4rem}
-.badge{--i:0;padding:.9rem 1.5rem;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.03);font:500 .95rem 'JetBrains Mono',monospace;animation:fl calc(5s + var(--i)*.6s) ease-in-out infinite;transition:box-shadow .5s,border-color .5s,background .5s}
+.skills-groups{display:grid;gap:2.2rem;margin:3rem 0 4rem;position:relative;z-index:2}
+.skill-group{display:flex;flex-direction:column;gap:.9rem}
+.skill-group-label{font:500 .78rem 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--b);opacity:.9}
+.badges{display:flex;flex-wrap:wrap;gap:.9rem;margin:0}
+.badge{--i:0;position:relative;overflow:hidden;padding:.9rem 2.75rem .9rem 1.4rem;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.03);font:500 .95rem 'JetBrains Mono',monospace;animation:fl calc(5s + var(--i)*.6s) ease-in-out infinite;transition:box-shadow .5s,border-color .5s,background .5s}
+.badge-label{position:relative;z-index:1}
+.badge-wm{position:absolute;right:10px;top:50%;translate:0 -50%;width:28px;height:28px;display:grid;place-items:center;opacity:.14;color:var(--fg);pointer-events:none;transition:opacity .4s ease,transform .45s cubic-bezier(.16,1,.3,1),color .4s ease}
+.badge-wm svg{width:100%;height:100%;display:block}
 .badge:hover{border-color:var(--b);box-shadow:0 0 34px rgba(0,229,255,.35);background:rgba(0,229,255,.07)}
+.badge:hover .badge-wm{opacity:.36;color:var(--b);transform:scale(1.14) rotate(-6deg)}
 .bars{display:grid;gap:1.4rem;max-width:760px}
 .bar-r{display:grid;grid-template-columns:clamp(140px,22vw,220px) 1fr 44px;align-items:center;gap:1rem;font-size:.9rem}
 .bar-r div{height:6px;border-radius:9px;background:var(--line);overflow:hidden}.bar-r b{display:block;height:100%;width:var(--w);background:linear-gradient(90deg,var(--a),var(--b));transform-origin:left;box-shadow:0 0 14px var(--b)}

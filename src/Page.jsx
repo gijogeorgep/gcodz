@@ -1,7 +1,8 @@
 import { memo } from 'react';
-import { SK, BR, PR, TL, SO, CERTS, ACHIEVEMENTS, PROFILE } from './data.js';
+import { SK_GROUPS, BR, PR, TL, SO, CERTS, ACHIEVEMENTS, PROFILE } from './data.js';
 import ContactForm from './ContactForm.jsx';
 import Testimonials from './Testimonials.jsx';
+import SkillIcon from './SkillIcon.jsx';
 
 const pad = i => String(i + 1).padStart(2, '0');
 const open = (onOpen, i, el) => onOpen(i, el.getBoundingClientRect());
@@ -142,7 +143,7 @@ function Page({ onOpen }) {
       <div><b data-n="2">0</b><span>Years active</span></div>
       <div><b data-n="11">0</b><span>Projects shipped</span></div>
       <div><b data-n="4" data-suffix="+">0</b><span>Client projects</span></div>
-      <div><b data-n="20">0</b><span>Skills &amp; tools</span></div>
+      <div><b data-n="25" data-suffix="+">0</b><span>Skills &amp; tools</span></div>
     </div>
     <div className="about-cv-row">
       <a className="btn cv-about-btn" href="/Gijo_George_CV.pdf" download="Gijo_George_CV.pdf" target="_blank" rel="noopener noreferrer" data-mag data-cur="PDF">
@@ -157,7 +158,21 @@ function Page({ onOpen }) {
   <div className="rot" data-speed="14"></div>
   <span className="eyebrow">02 — Skills &amp; Stack</span>
   <h2 className="big" id="sk-h">Tools of the craft</h2>
-  <div className="badges" id="badges">{SK.map((s, i) => <span className="badge" key={s} data-cur="" style={{ '--i': i % 5 }}>{s}</span>)}</div>
+  <div className="skills-groups" id="badges">
+    {SK_GROUPS.map((group, gi) => (
+      <div className="skill-group" key={group.title}>
+        <span className="skill-group-label">0{gi + 1} / {group.title}</span>
+        <div className="badges">
+          {group.items.map((s, i) => (
+            <span className="badge" key={s} data-cur="" style={{ '--i': i % 5 }}>
+              <SkillIcon name={s} />
+              <span className="badge-label">{s}</span>
+            </span>
+          ))}
+        </div>
+      </div>
+    ))}
+  </div>
   <div className="bars" id="bars">{BR.map(b => <div className="bar-r" key={b[0]}><span>{b[0]}</span><div><b style={{ '--w': b[1] + '%' }}></b></div><span className="mono">{b[1]}%</span></div>)}</div>
 </section>
 

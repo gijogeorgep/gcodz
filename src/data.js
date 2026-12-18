@@ -1,29 +1,48 @@
-// Technical & Soft Skills
-export const SK = [
-  'MongoDB',
-  'Express.js',
-  'React.js',
-  'Node.js',
-  'Next.js',
-  'JavaScript (ES6+)',
-  'Tailwind CSS',
-  'Redux',
-  'Zustand',
-  'RESTful APIs',
-  'JWT Auth',
-  'Figma (UI/UX)',
-  'Git & GitHub',
-  'Cloudinary',
-  'Razorpay',
-  'Cashfree',
-  'Shadcn UI',
-  'SQL',
-  'Firebase',
-  'SEO Optimization',
-  'TypeScript (Basic)',
-  'Problem Solving',
-  'Team Collaboration'
+// Technical Skills (grouped by domain)
+export const SK_GROUPS = [
+  {
+    title: 'Frontend & UI',
+    items: [
+      'React.js',
+      'Next.js',
+      'JavaScript (ES6+)',
+      'TypeScript',
+      'Tailwind CSS',
+      'Shadcn UI',
+      'Redux',
+      'Zustand',
+      'Figma (UI/UX)',
+      'Framer Motion',
+      'GSAP'
+    ]
+  },
+  {
+    title: 'Backend & Databases',
+    items: [
+      'Node.js',
+      'Express.js',
+      'MongoDB',
+      'Mongoose',
+      'SQL',
+      'Firebase',
+      'RESTful APIs',
+      'JWT Auth'
+    ]
+  },
+  {
+    title: 'Integrations & Deployment',
+    items: [
+      'Payment Gateways (Razorpay / Cashfree)',
+      'Cloudinary',
+      'Nodemailer',
+      'Git & GitHub',
+      'Vercel',
+      'SEO Optimization'
+    ]
+  }
 ];
+
+export const SK = SK_GROUPS.flatMap((g) => g.items);
 
 export const BR = [
   ['Frontend & Next.js', 95],
@@ -342,14 +361,14 @@ export const SO = [
   { name: 'WA', label: 'WhatsApp', url: 'https://wa.me/919778230292' },
   { name: 'LI', label: 'LinkedIn', url: 'https://www.linkedin.com/in/gijo-george-p/' },
   { name: 'GH', label: 'GitHub', url: 'https://github.com' },
-  { name: 'EM', label: 'Email', url: 'mailto:gijogeorgep02@gmail.com' }
+  { name: 'EM', label: 'Email', url: 'mailto:gijo@gcodz.in' }
 ];
 
 export const PROFILE = {
   name: 'GIJO GEORGE P',
   brand: 'GCODZ',
   title: 'Full Stack Developer | UI Designer',
-  email: 'gijogeorgep02@gmail.com',
+  email: 'gijo@gcodz.in',
   phone: '+91 97782 30292',
   whatsapp: 'https://wa.me/919778230292',
   instagram: 'https://instagram.com/g_co_dz',

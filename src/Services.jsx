@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { SERVICES, PROFILE } from './data.js';
+import { SERVICES, CUSTOM_INDUSTRIES, PROFILE } from './data.js';
 import { scroller } from './motion.js';
 
 const handleCardMove = (e) => {
@@ -70,6 +70,15 @@ export default function Services() {
             </div>
           </motion.article>
         ))}
+      </div>
+
+      <div className="sv-industries">
+        <span className="sv-ind-label">Industries &amp; Custom Systems Built to Order:</span>
+        <div className="sv-ind-pills">
+          {CUSTOM_INDUSTRIES.map((ind) => (
+            <span key={ind} className="sv-ind-pill">{ind}</span>
+          ))}
+        </div>
       </div>
 
       <div className="sv-cta-bar">

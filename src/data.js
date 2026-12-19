@@ -79,6 +79,17 @@ export const SERVICES = [
   }
 ];
 
+export const CUSTOM_INDUSTRIES = [
+  'Hospital & Clinic Booking',
+  'Hotel & Resort Management',
+  'Restaurant QR Menu & Ordering',
+  'Real Estate Portals',
+  'Inventory & Billing / POS',
+  'School & College ERP',
+  'Gym, Salon & Event Booking',
+  'Custom API & Admin Dashboards'
+];
+
 // Projects data:
 // [title, subtitle, description, tags, hue1, hue2, features, liveStatus, images, liveUrl]
 export const PR = [

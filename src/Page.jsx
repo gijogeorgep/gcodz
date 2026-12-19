@@ -1,5 +1,6 @@
 import { memo } from 'react';
 import { SK_GROUPS, BR, PR, TL, SO, CERTS, ACHIEVEMENTS, PROFILE } from './data.js';
+import { SOLUTIONS, PROJECT_SOLUTION_MAP } from './solutionsData.js';
 import ContactForm from './ContactForm.jsx';
 import Testimonials from './Testimonials.jsx';
 import Services from './Services.jsx';
@@ -55,7 +56,13 @@ const renderIcon = (name) => {
   }
 };
 
-function Page({ onOpen }) {
+function Page({ onOpen, onNavigate }) {
+  const goSolution = (e, path) => {
+    e.preventDefault();
+    e.stopPropagation();
+    onNavigate && onNavigate(path);
+  };
+
   return (<>
     <div className="pl" id="pl" aria-hidden="true">
       <div className="pl-hello" id="plHello">hello world</div>
@@ -93,6 +100,13 @@ function Page({ onOpen }) {
       <a href="/journey" data-section="journey"><span>Journey</span></a>
       <a href="/reviews" data-section="reviews"><span>Reviews</span></a>
       <a href="/services" data-section="services"><span>Services</span></a>
+      <div className="menu-sol-row">
+        {SOLUTIONS.map((s) => (
+          <a key={s.slug} href={s.path} className="menu-sol-pill" onClick={(e) => goSolution(e, s.path)}>
+            {s.navLabel}
+          </a>
+        ))}
+      </div>
       <a href="/contact" data-section="contact"><span>Contact</span></a>
       <a href="/Gijo_George_CV.pdf" download="Gijo_George_CV.pdf" target="_blank" rel="noopener noreferrer" className="menu-cv-link">
         <span>Download CV (PDF) 📄</span>
@@ -251,6 +265,16 @@ function Page({ onOpen }) {
                     <div className="meta-row">
                       <span className="num">{pad(i)}</span>
                       <span className="cat">{p[1]}</span>
+                      {PROJECT_SOLUTION_MAP[p[0]] && (
+                        <a
+                          href={PROJECT_SOLUTION_MAP[p[0]]}
+                          className="card-sol-pill"
+                          onClick={(e) => goSolution(e, PROJECT_SOLUTION_MAP[p[0]])}
+                          title={`Explore ${p[0]} solution page`}
+                        >
+                          Solution →
+                        </a>
+                      )}
                       {p[9] ? (
                         <a
                           href={p[9]}
@@ -363,6 +387,14 @@ function Page({ onOpen }) {
       </section>
     </main>
     <footer className="foot" id="foot">
+      <div className="foot-links" aria-label="Solutions">
+        {SOLUTIONS.map((s) => (
+          <a key={s.slug} href={s.path} onClick={(e) => goSolution(e, s.path)}>
+            {s.navLabel}
+          </a>
+        ))}
+        <a href="/services" data-section="services">+ Custom Industry Systems</a>
+      </div>
       <b>GCODZ</b>
       <small>© 2026 GCODZ — Designed &amp; built with motion in mind.</small>
     </footer>

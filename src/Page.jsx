@@ -96,13 +96,6 @@ function Page({ onOpen, onNavigate }) {
       <a href="/journey" data-section="journey"><span>Journey</span></a>
       <a href="/reviews" data-section="reviews"><span>Reviews</span></a>
       <a href="/services" data-section="services"><span>Services</span></a>
-      <div className="menu-sol-row">
-        {SOLUTIONS.map((s) => (
-          <a key={s.slug} href={s.path} className="menu-sol-pill" onClick={(e) => goSolution(e, s.path)}>
-            {s.navLabel}
-          </a>
-        ))}
-      </div>
       <a href="/contact" data-section="contact"><span>Contact</span></a>
       <a href="/Gijo_George_CV.pdf" download="Gijo_George_CV.pdf" target="_blank" rel="noopener noreferrer" className="menu-cv-link">
         <span>Download CV (PDF) 📄</span>
@@ -136,8 +129,31 @@ function Page({ onOpen, onNavigate }) {
           </div>
         </div>
         <div className="stage" aria-hidden="true">
-          <div className="pw" data-d="30" style={{ right: '14%', top: '12%' }}><div className="cube" id="cube"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
-          <div className="pw" data-d="-40" style={{ right: '4%', bottom: '16%' }}><div className="ring3"></div></div>
+          <div className="mern-orbit"></div>
+          <div className="pw" data-d="28" style={{ right: '12%', top: '10%' }}>
+            <div className="mern-node mern-react" style={{ '--fd': '0s' }}>
+              <img src="https://img.icons8.com/?id=123603&format=png&size=96" alt="React.js" width="38" height="38" />
+              <span>React</span>
+            </div>
+          </div>
+          <div className="pw" data-d="-34" style={{ left: '14%', top: '28%' }}>
+            <div className="mern-node mern-mongo" style={{ '--fd': '-1.6s' }}>
+              <img src="https://img.icons8.com/?id=bosfpvRzNOG8&format=png&size=96" alt="MongoDB" width="38" height="38" />
+              <span>MongoDB</span>
+            </div>
+          </div>
+          <div className="pw" data-d="24" style={{ right: '6%', bottom: '20%' }}>
+            <div className="mern-node mern-node-js" style={{ '--fd': '-2.8s' }}>
+              <img src="https://img.icons8.com/?id=FQlr_bFSqEdG&format=png&size=96" alt="Node.js" width="38" height="38" />
+              <span>Node.js</span>
+            </div>
+          </div>
+          <div className="pw" data-d="-26" style={{ left: '22%', bottom: '12%' }}>
+            <div className="mern-node mern-express" style={{ '--fd': '-3.8s' }}>
+              <img src="https://img.icons8.com/?id=kg46nzoJrmTR&format=png&size=96" alt="Express.js" width="38" height="38" />
+              <span>Express</span>
+            </div>
+          </div>
         </div>
         <div className="scrollind"><span>SCROLL</span><i></i></div>
       </section>

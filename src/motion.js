@@ -374,7 +374,7 @@ tl.from('.nav',{yPercent:-160,opacity:0,duration:1.2},0)
 .from(subw,{y:30,opacity:0,stagger:.05,duration:1},.7)
 .from('.acts>*',{y:30,opacity:0,stagger:.1,duration:1},1)
 .from('.hero-profile-wrap',{opacity:0,scale:1.06,duration:1.8},0)
-.from('.cube,.ring3',{scale:0,opacity:0,stagger:.15,duration:1.4},.9)
+.from('.mern-orbit,.mern-node',{scale:0,opacity:0,stagger:.12,duration:1.3},.9)
 .from('.orb',{opacity:0,scale:.5,stagger:.2,duration:2.4},0)
 .from('.scrollind',{opacity:0,y:20,duration:1},1.4)
 .add(()=>{lenis&&lenis.start();typeTerm();particles();ScrollTrigger.refresh()},.6)}

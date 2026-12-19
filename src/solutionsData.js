@@ -1,7 +1,7 @@
 export const SOLUTIONS = [
   {
     slug: 'lms-development',
-    path: '/solutions/lms-development',
+    path: '/services/lms-development',
     navLabel: 'LMS Development',
     shortDesc: 'Custom e-learning portals, course marketplaces & student dashboards',
     seo: {
@@ -10,11 +10,11 @@ export const SOLUTIONS = [
         'Build a custom LMS website, online course portal & student dashboard with Razorpay/Cashfree payments and RBAC. Fast MERN & Next.js development by gcodz.',
       keywords:
         'custom LMS development, LMS web application, LMS application, LMS website developer Kerala, e-learning portal development, online course website developer India, Synapse Edu Hub, gcodz',
-      canonical: 'https://www.gcodz.in/solutions/lms-development',
+      canonical: 'https://www.gcodz.in/services/lms-development',
       ogImage: 'https://www.gcodz.in/projects/synapse_homepage.png'
     },
     hero: {
-      eyebrow: 'Solution 01 — E-Learning & EdTech',
+      eyebrow: 'Service 01 — E-Learning & EdTech',
       h1: 'Custom LMS Website & Portal Development',
       valueProp:
         'Launch your own branded online academy, coaching portal, or corporate training LMS with role-based classrooms, video lessons, progress tracking, and zero monthly SaaS commissions.',
@@ -115,7 +115,7 @@ export const SOLUTIONS = [
   },
   {
     slug: 'crm-development',
-    path: '/solutions/crm-development',
+    path: '/services/crm-development',
     navLabel: 'CRM Development',
     shortDesc: 'Custom lead pipelines, sales dashboards & client lifecycle portals',
     seo: {
@@ -124,11 +124,11 @@ export const SOLUTIONS = [
         'Custom CRM web application development with lead pipelines, team roles, and analytics dashboards. Tailored MERN & Next.js CRM solutions by gcodz.',
       keywords:
         'custom CRM development, CRM web application, CRM application, CRM software developer Kerala, lead management web app, sales pipeline CRM developer, Esta Connect, gcodz',
-      canonical: 'https://www.gcodz.in/solutions/crm-development',
+      canonical: 'https://www.gcodz.in/services/crm-development',
       ogImage: 'https://www.gcodz.in/profilepic.png'
     },
     hero: {
-      eyebrow: 'Solution 02 — Sales & Operations',
+      eyebrow: 'Service 02 — Sales & Operations',
       h1: 'Custom CRM Software & Lead Portal Development',
       valueProp:
         'Replace scattered spreadsheets with a fast, custom-built CRM tailored to your exact sales pipeline, follow-ups, and team roles—without paying per-seat SaaS fees forever.',
@@ -229,7 +229,7 @@ export const SOLUTIONS = [
   },
   {
     slug: 'task-management',
-    path: '/solutions/task-management',
+    path: '/services/task-management',
     navLabel: 'Task Management',
     shortDesc: 'Custom Kanban boards, sprint tracking & team productivity apps',
     seo: {
@@ -238,11 +238,11 @@ export const SOLUTIONS = [
         'Custom task management, Kanban board & team sprint web app development using React, Zustand, Node.js, and MongoDB. Built for agencies & startups by gcodz.',
       keywords:
         'custom task management software, task management web application, task management application, project management web app developer, Kanban board React developer, Taskin, gcodz',
-      canonical: 'https://www.gcodz.in/solutions/task-management',
+      canonical: 'https://www.gcodz.in/services/task-management',
       ogImage: 'https://www.gcodz.in/profilepic.png'
     },
     hero: {
-      eyebrow: 'Solution 03 — Team Productivity',
+      eyebrow: 'Service 03 — Team Productivity',
       h1: 'Custom Task & Project Management Software',
       valueProp:
         'Keep projects, sprints, and client deliverables on schedule with a fast, custom-built task management portal designed around how your team actually works.',
@@ -343,7 +343,7 @@ export const SOLUTIONS = [
   },
   {
     slug: 'hrm-payroll',
-    path: '/solutions/hrm-payroll',
+    path: '/services/hrm-payroll',
     navLabel: 'HRM & Payroll',
     shortDesc: 'Employee portals, attendance, leave tracking & automated payroll',
     seo: {
@@ -352,11 +352,11 @@ export const SOLUTIONS = [
         'Custom HRM, attendance, leave management & payroll web app development in Kerala. Secure role-based employee & HR portals built with MERN & Next.js by gcodz.',
       keywords:
         'custom HRM software development, HRM web application, HRM application, payroll web application, payroll software developer Kerala, HR portal web app developer Kozhikode, attendance leave management system, gcodz',
-      canonical: 'https://www.gcodz.in/solutions/hrm-payroll',
+      canonical: 'https://www.gcodz.in/services/hrm-payroll',
       ogImage: 'https://www.gcodz.in/profilepic.png'
     },
     hero: {
-      eyebrow: 'Solution 04 — HR & Workforce Ops',
+      eyebrow: 'Service 04 — HR & Workforce Ops',
       h1: 'Custom HRM, Attendance & Payroll Web App',
       valueProp:
         'Streamline employee onboarding, daily attendance, leave approvals, and monthly payslip generation in one secure, easy-to-use HR portal—with zero per-employee SaaS fees.',
@@ -457,7 +457,7 @@ export const SOLUTIONS = [
   },
   {
     slug: 'portfolio-websites',
-    path: '/solutions/portfolio-websites',
+    path: '/services/portfolio-websites',
     navLabel: 'Portfolio & Business Sites',
     shortDesc: 'High-converting personal portfolios, business sites & landing pages',
     seo: {
@@ -466,11 +466,11 @@ export const SOLUTIONS = [
         'Affordable, fast, SEO-ready personal portfolio, business website & landing page development in Kozhikode, Calicut, Kochi & Kerala by gcodz.',
       keywords:
         'portfolio website developer, business website development Kerala, low cost website developer Kozhikode, landing page designer Calicut, custom web application Kerala, gcodz',
-      canonical: 'https://www.gcodz.in/solutions/portfolio-websites',
+      canonical: 'https://www.gcodz.in/services/portfolio-websites',
       ogImage: 'https://www.gcodz.in/projects/vayika_homepage.jpg'
     },
     hero: {
-      eyebrow: 'Solution 05 — Brand & Web Presence',
+      eyebrow: 'Service 05 — Brand & Web Presence',
       h1: 'Custom Portfolio & Business Website Design',
       valueProp:
         'Stand out online with a fast, animated, mobile-first website built to convert visitors into clients and job offers—tailored to your exact needs and budget.',
@@ -575,14 +575,14 @@ export const SOLUTION_BY_SLUG = Object.fromEntries(SOLUTIONS.map((s) => [s.slug,
 
 // Map project titles in PR (data.js) to their matching solution page
 export const PROJECT_SOLUTION_MAP = {
-  'Synapse Edu Hub': '/solutions/lms-development',
-  'Crescent Study Centre': '/solutions/lms-development',
-  'Esta Connect': '/solutions/crm-development',
-  Taskin: '/solutions/task-management',
-  'Vayika Book': '/solutions/portfolio-websites',
-  'Mahila Vikas Samaj': '/solutions/portfolio-websites',
-  'MySteel India': '/solutions/portfolio-websites',
-  'CV Craft': '/solutions/portfolio-websites',
-  MarryMitra: '/solutions/crm-development',
-  Rentey: '/solutions/crm-development'
+  'Synapse Edu Hub': '/services/lms-development',
+  'Crescent Study Centre': '/services/lms-development',
+  'Esta Connect': '/services/crm-development',
+  Taskin: '/services/task-management',
+  'Vayika Book': '/services/portfolio-websites',
+  'Mahila Vikas Samaj': '/services/portfolio-websites',
+  'MySteel India': '/services/portfolio-websites',
+  'CV Craft': '/services/portfolio-websites',
+  MarryMitra: '/services/crm-development',
+  Rentey: '/services/crm-development'
 };

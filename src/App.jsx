@@ -7,8 +7,8 @@ import { initMotion } from './motion.js';
 
 function getSolutionSlug(pathname) {
   const clean = pathname.replace(/\/+$/, '');
-  if (clean.startsWith('/solutions/')) {
-    const slug = clean.slice('/solutions/'.length);
+  if (clean.startsWith('/services/')) {
+    const slug = clean.slice('/services/'.length);
     if (SOLUTION_BY_SLUG[slug]) return slug;
   }
   return null;

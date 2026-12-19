@@ -270,9 +270,9 @@ function Page({ onOpen, onNavigate }) {
                           href={PROJECT_SOLUTION_MAP[p[0]]}
                           className="card-sol-pill"
                           onClick={(e) => goSolution(e, PROJECT_SOLUTION_MAP[p[0]])}
-                          title={`Explore ${p[0]} solution page`}
+                          title={`Build a similar ${p[0]} project`}
                         >
-                          Solution →
+                          Build Similar →
                         </a>
                       )}
                       {p[9] ? (

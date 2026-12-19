@@ -43,7 +43,7 @@ for (const sol of SOLUTIONS) {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.gcodz.in/' },
-          { '@type': 'ListItem', position: 2, name: 'Solutions', item: 'https://www.gcodz.in/services' },
+          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.gcodz.in/services' },
           { '@type': 'ListItem', position: 3, name: sol.navLabel, item: sol.seo.canonical }
         ]
       }
@@ -125,8 +125,8 @@ for (const sol of SOLUTIONS) {
 
   html = html.replace('<div id="root"></div>', staticBody);
 
-  const outDir = path.join(distDir, 'solutions', sol.slug);
+  const outDir = path.join(distDir, 'services', sol.slug);
   fs.mkdirSync(outDir, { recursive: true });
   fs.writeFileSync(path.join(outDir, 'index.html'), html, 'utf8');
-  console.log(`Pre-rendered: /solutions/${sol.slug}/index.html`);
+  console.log(`Pre-rendered: /services/${sol.slug}/index.html`);
 }

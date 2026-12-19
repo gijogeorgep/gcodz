@@ -123,7 +123,7 @@ export default function SolutionPage({ slug, onNavigate }) {
             {
               '@type': 'ListItem',
               position: 2,
-              name: 'Solutions',
+              name: 'Services',
               item: 'https://www.gcodz.in/services'
             },
             {
@@ -183,7 +183,7 @@ export default function SolutionPage({ slug, onNavigate }) {
               aria-expanded={dropOpen}
               onClick={() => setDropOpen((v) => !v)}
             >
-              <span>Solutions</span>
+              <span>Services</span>
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
                 <polyline points="6 9 12 15 18 9"></polyline>
               </svg>
@@ -234,7 +234,7 @@ export default function SolutionPage({ slug, onNavigate }) {
         <div className="sol-mobile-menu">
           <a href="/" onClick={(e) => handleLink(e, '/')}>Home</a>
           <div className="sol-mobile-group">
-            <span className="eyebrow" style={{ marginBottom: '.6rem' }}>Solutions</span>
+            <span className="eyebrow" style={{ marginBottom: '.6rem' }}>Services</span>
             {SOLUTIONS.map((s) => (
               <a key={s.slug} href={s.path} onClick={(e) => handleLink(e, s.path)}>
                 {s.navLabel}
@@ -251,7 +251,7 @@ export default function SolutionPage({ slug, onNavigate }) {
         <nav className="sol-crumb" aria-label="Breadcrumb">
           <a href="/" onClick={(e) => handleLink(e, '/')}>Home</a>
           <span>/</span>
-          <a href="/services" onClick={(e) => handleLink(e, '/services')}>Solutions</a>
+          <a href="/services" onClick={(e) => handleLink(e, '/services')}>Services</a>
           <span>/</span>
           <span className="sol-crumb-cur">{sol.navLabel}</span>
         </nav>

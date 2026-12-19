@@ -372,6 +372,8 @@ body.is-dragging-card .card{pointer-events:none;user-select:none}
 .sol-mobile-group{display:flex;flex-direction:column;gap:.45rem;margin:.5rem 0}
 .sol-mobile-group a{font-size:1.05rem;color:var(--b)}
 .foot{position:relative;text-align:center;overflow:hidden;padding:6vh 0 3vh}.foot b{display:block;font-size:clamp(5rem,26vw,26rem);line-height:.8;letter-spacing:-.06em;font-weight:700;background:linear-gradient(#fff3,transparent);-webkit-background-clip:text;background-clip:text;color:transparent}
+.foot-brand{display:flex;justify-content:center;padding:1rem 6vw 0;pointer-events:none;user-select:none}
+.foot-logo{width:min(74vw,920px);height:auto;display:block;opacity:.22;-webkit-mask-image:linear-gradient(180deg,#000 10%,transparent 95%);mask-image:linear-gradient(180deg,#000 10%,transparent 95%)}
 .foot small{display:block;color:var(--mut);margin-top:2rem;font-size:.8rem}
 @media(max-width:900px){
 .links,.cta,.cv-btn{display:none}.burger{display:block}.hero{grid-template-columns:1fr;padding-top:16vh}.stage{height:360px}

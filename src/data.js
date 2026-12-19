@@ -164,7 +164,9 @@ export const PR = [
       'Implemented secure user authentication with saved draft management and Tailwind styling'
     ],
     'Live',
-    null,
+    [
+      { src: '/projects/cvcrat_homepage.png', caption: 'CV Craft Resume Builder Homepage' }
+    ],
     'http://cvcraft.in/'
   ],
   [

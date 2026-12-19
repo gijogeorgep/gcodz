@@ -360,7 +360,7 @@ gsap.from('.fld,#send',{y:40,opacity:0,stagger:.1,duration:1,ease:EO,scrollTrigg
 gsap.from('.soc a',{scale:0,rotation:-180,stagger:.1,duration:1.1,ease:EO,scrollTrigger:{trigger:'.soc',start:'top 92%'}});
 gsap.from('.cglow',{scale:.4,opacity:0,duration:2,ease:EO,scrollTrigger:{trigger:'#contact',start:'top 70%'}});
 /* final transition */
-gsap.from('#foot b',{yPercent:60,opacity:0,scale:.9,ease:'none',scrollTrigger:{trigger:'#foot',start:'top bottom',end:'bottom bottom',scrub:true}})}
+gsap.from('#foot .foot-brand',{yPercent:60,opacity:0,scale:.9,ease:'none',scrollTrigger:{trigger:'#foot',start:'top bottom',end:'bottom bottom',scrub:true}})}
 
 /* ---------- form ---------- */
 

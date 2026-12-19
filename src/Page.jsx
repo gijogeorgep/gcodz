@@ -85,10 +85,6 @@ function Page({ onOpen, onNavigate }) {
         <a href="/contact" data-section="contact" data-cur="">Contact</a>
       </nav>
       <div className="nav-actions">
-        <a className="cv-btn" href="/Gijo_George_CV.pdf" download="Gijo_George_CV.pdf" target="_blank" rel="noopener noreferrer" data-mag data-cur="PDF" title="Download Gijo George CV (PDF)">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-          <span>CV</span>
-        </a>
         <a className="cta" href="/contact" data-section="contact" data-mag data-cur="">Let’s talk</a>
       </div>
       <button className="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
@@ -395,8 +391,10 @@ function Page({ onOpen, onNavigate }) {
         ))}
         <a href="/services" data-section="services">+ Custom Industry Systems</a>
       </div>
-      <b>GCODZ</b>
-      <small>© 2026 GCODZ — Designed &amp; built with motion in mind.</small>
+      <div className="foot-brand">
+        <img src="/gcodz_nav_logo.png" alt="gcodz" className="foot-logo" loading="lazy" />
+      </div>
+      <small>© 2026 gcodz — Designed &amp; built with motion in mind.</small>
     </footer>
   </>);
 }
